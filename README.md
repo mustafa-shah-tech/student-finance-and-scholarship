@@ -2,12 +2,11 @@
   <h1>Student Finance & Scholarship</h1>
   <p><strong>Pakistan Student Finance & Scholarship Hub</strong></p>
 
-  [![Live Site](https://img.shields.io/badge/Live-Site-success?style=for-the-badge&logo=vercel)](https://mustafa-shah-tech.github.io/student-finance-and-scholarship)
+  [![Live Site](https://img.shields.io/badge/Live-Site-success?style=for-the-badge&logo=github)](https://mustafa-shah-tech.github.io/student-finance-and-scholarship)
   [![GitHub Pages](https://img.shields.io/badge/GitHub-Pages-181717?style=for-the-badge&logo=github)](https://mustafa-shah-tech.github.io/student-finance-and-scholarship)
   [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
   [![Bootstrap 5](https://img.shields.io/badge/Bootstrap_5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
   [![Vanilla JS](https://img.shields.io/badge/Vanilla_JS-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-  [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 </div>
 
 ---
@@ -141,7 +140,7 @@ We welcome contributions to help Pakistani students! Whether it's adding a new s
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+The existing documentation identifies MIT as the intended license, but a standalone license file was not confirmed. Contact the maintainer before redistribution.
 
 ## Disclaimer
 
